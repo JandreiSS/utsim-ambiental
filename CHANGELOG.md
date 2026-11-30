@@ -4,6 +4,12 @@ As mudanças deste repositório ficam registradas aqui.
 
 ## [Não lançado]
 
+### Corrigido
+- A língua no pé da barra lateral saía cortada na borda de baixo e, numa janela baixa, por cima das últimas telas. A barra da família ganhou um pé próprio (`Barra::mostrar_com_pe`, família v0.2.2) e o app passa a usá-lo.
+
+### Alterado
+- Usa a família pela tag v0.2.2 (era a v0.2.1).
+
 ### Novo
 - UTSim Ambiental, fase AM13 (núcleo): `camada3d` monta o que a cena 3D do UTSim desenha sobre uma replicação (potência da fábrica e de cada nó no instante, pela mesma curva de carga do app, energia de cada nó para o brilho no piso, janela de pico da tarifa e a mochila de cada peça refugada). `rodar::simular_uma` roda uma replicação só com rastro, igual à de mesmo número de `simular`.
 

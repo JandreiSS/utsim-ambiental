@@ -238,6 +238,7 @@ impl App {
                 v
             })
             .collect();
+        let mut tela = self.tela;
         Barra {
             nome: crate::TITULO,
             cor: COR_APP,
@@ -245,8 +246,7 @@ impl App {
             linhas: &linhas,
             grupos: &grupos,
         }
-        .mostrar(ui, &mut self.tela);
-        ui.with_layout(egui::Layout::bottom_up(egui::Align::Min), |ui| {
+        .mostrar_com_pe(ui, &mut tela, |ui| {
             let mut i = utsim_idiomas::atual();
             if utsim_idiomas::seletor(ui, "idioma", &mut i) {
                 utsim_idiomas::definir(i);
@@ -254,6 +254,7 @@ impl App {
                 self.gravar_config();
             }
         });
+        self.tela = tela;
     }
 
     /// A abertura: abrir um modelo do UTSim, o exemplo, os recentes e onde fica salvo.
