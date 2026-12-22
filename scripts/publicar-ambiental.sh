@@ -52,7 +52,7 @@ fi
     --saida "$SAIDA" \
     --produto ambiental \
     --nome "UTSim Ambiental" \
-    --descricao "Energia, emissões e impacto ambiental da fábrica simulada, da família UTSim" \
+    --descricao "Energia, emissões e impacto ambiental da fábrica simulada" \
     --subtitulo "Energia e impacto ambiental" \
     --autor "UTSim" \
     --cor "#2FA24A" \
